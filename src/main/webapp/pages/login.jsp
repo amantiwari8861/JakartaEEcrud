@@ -11,7 +11,6 @@
   <body>
 
       <jsp:include page="/components/navbar.jsp"></jsp:include>
-      <jsp:include page="/components/alert.jsp"></jsp:include>
 
       <!-- Centered Login Card -->
       <div class="container-fluid d-flex justify-content-center align-items-center" style="height:calc(100vh - 60px);">
@@ -19,6 +18,7 @@
               
               <div class="card-body">
                   <h3 class="text-center mb-4">Login</h3>
+      <jsp:include page="/components/alert.jsp"></jsp:include>
 
                   <form action="<%=request.getContextPath()%>/loginController" method="post">
                       

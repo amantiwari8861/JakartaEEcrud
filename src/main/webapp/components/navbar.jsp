@@ -25,8 +25,18 @@
 					</ul></li>
 			</ul>
 			<div class="d-flex gap-3">
+			<%
+				Boolean isLoggedIn=(Boolean)session.getAttribute("isLoggedIn");
+				if(isLoggedIn!=null && isLoggedIn==true)
+				{
+			%>
+			<a href="LogoutController"><button class="btn btn-warning">Logout</button></a>
+			<%}
+				else{
+			%>
 				<a href="<%=request.getContextPath()%>/pages/register.jsp"><button class="btn btn-success">Register</button></a>
 				<a href="<%=request.getContextPath()%>/pages/login.jsp"><button class="btn btn-primary">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></button></a>
+				<%} %>
 			</div>
 		</div>
 	</div>

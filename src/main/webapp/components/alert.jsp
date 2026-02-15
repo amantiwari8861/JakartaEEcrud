@@ -1,6 +1,6 @@
 <% 
     String successMsg = (String) request.getAttribute("successMsg");
-    String errorMsg = (String) request.getAttribute("errorMsg");
+    String errorMsg = (String) request.getAttribute("errMsg");
 %>
 
 <% if(successMsg != null) { %>
